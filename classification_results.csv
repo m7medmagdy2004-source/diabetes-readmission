@@ -1,0 +1,6 @@
+model,best_params,cv_roc_auc,threshold,accuracy,precision,recall,f1,roc_auc,pr_auc,tn,fp,fn,tp
+Baseline (majority),{},0.5,0.5,0.8861,0.0,0.0,0.0,0.5,0.1139,26407,0,3395,0
+Decision Tree (entropy),"{'m__class_weight': None, 'm__max_depth': 5, 'm__min_samples_leaf': 200}",0.6445,0.1335,0.6785,0.1822,0.5225,0.2702,0.6532,0.2006,18446,7961,1621,1774
+"Naive Bayes (categorical, Laplace)",{},0.6461,0.1455,0.6974,0.1832,0.4789,0.2651,0.653,0.1989,19159,7248,1769,1626
+Naive Bayes (Gaussian on PCA),{},0.6186,0.0751,0.7127,0.1752,0.4103,0.2455,0.6198,0.1844,19848,6559,2002,1393
+"k-NN (Euclidean, PCA)",{'m__n_neighbors': 501},0.628,0.1277,0.7273,0.1826,0.4009,0.2509,0.6369,0.2012,20315,6092,2034,1361

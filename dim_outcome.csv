@@ -1,0 +1,10 @@
+OutcomeKey,readmitted,diabetesMed,change
+1,NO,No,No
+2,>30,Yes,Ch
+3,NO,Yes,No
+4,NO,Yes,Ch
+5,>30,Yes,No
+6,<30,Yes,Ch
+7,>30,No,No
+8,<30,No,No
+9,<30,Yes,No

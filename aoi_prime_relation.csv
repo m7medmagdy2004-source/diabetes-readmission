@@ -1,0 +1,5 @@
+age_group,prior_inpatient,count Contrast (other),count Target (<30d),t_weight% Contrast (other),t_weight% Target (<30d),d_weight% Contrast (other),d_weight% Target (<30d)
+60 and over,1 or more,18873,3729,21.44,32.96,83.5,16.5
+60 and over,None,39617,4191,45.01,37.04,90.43,9.57
+Under 60,1 or more,8601,1895,9.77,16.75,81.95,18.05
+Under 60,None,20935,1499,23.78,13.25,93.32,6.68

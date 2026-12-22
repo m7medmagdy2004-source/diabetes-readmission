@@ -1,0 +1,475 @@
+AdmissionKey,admission_type_id,discharge_disposition_id,admission_source_id,admission_type,discharge_disposition,admission_source
+1,6,25,1,Unknown,Not Mapped, Physician Referral
+2,1,1,7,Emergency,Discharged to home, Emergency Room
+3,2,1,2,Urgent,Discharged to home,Clinic Referral
+4,3,1,2,Elective,Discharged to home,Clinic Referral
+5,2,1,4,Urgent,Discharged to home,Transfer from a hospital
+6,3,3,4,Elective,Discharged/transferred to SNF,Transfer from a hospital
+7,1,3,7,Emergency,Discharged/transferred to SNF, Emergency Room
+8,1,6,7,Emergency,Discharged/transferred to home with home health service, Emergency Room
+9,3,6,2,Elective,Discharged/transferred to home with home health service,Clinic Referral
+10,2,6,1,Urgent,Discharged/transferred to home with home health service, Physician Referral
+11,1,1,1,Emergency,Discharged to home, Physician Referral
+12,1,2,7,Emergency,Discharged/transferred to another short term hospital, Emergency Room
+13,1,5,7,Emergency,Discharged/transferred to another type of inpatient care institution, Emergency Room
+14,2,6,2,Urgent,Discharged/transferred to home with home health service,Clinic Referral
+15,2,11,2,Urgent,Expired,Clinic Referral
+16,2,1,1,Urgent,Discharged to home, Physician Referral
+17,1,11,7,Emergency,Expired, Emergency Room
+18,3,5,4,Elective,Discharged/transferred to another type of inpatient care institution,Transfer from a hospital
+19,2,6,4,Urgent,Discharged/transferred to home with home health service,Transfer from a hospital
+20,3,6,4,Elective,Discharged/transferred to home with home health service,Transfer from a hospital
+21,2,3,2,Urgent,Discharged/transferred to SNF,Clinic Referral
+22,3,1,1,Elective,Discharged to home, Physician Referral
+23,3,3,1,Elective,Discharged/transferred to SNF, Physician Referral
+24,2,11,4,Urgent,Expired,Transfer from a hospital
+25,1,7,7,Emergency,Left AMA, Emergency Room
+26,6,25,7,Unknown,Not Mapped, Emergency Room
+27,2,1,7,Urgent,Discharged to home, Emergency Room
+28,6,1,1,Unknown,Discharged to home, Physician Referral
+29,6,1,7,Unknown,Discharged to home, Emergency Room
+30,6,25,4,Unknown,Not Mapped,Transfer from a hospital
+31,6,3,7,Unknown,Discharged/transferred to SNF, Emergency Room
+32,3,2,4,Elective,Discharged/transferred to another short term hospital,Transfer from a hospital
+33,2,5,2,Urgent,Discharged/transferred to another type of inpatient care institution,Clinic Referral
+34,6,25,5,Unknown,Not Mapped, Transfer from a Skilled Nursing Facility (SNF)
+35,2,11,6,Urgent,Expired, Transfer from another health care facility
+36,3,1,4,Elective,Discharged to home,Transfer from a hospital
+37,6,3,1,Unknown,Discharged/transferred to SNF, Physician Referral
+38,3,1,20,Elective,Discharged to home, Not Mapped
+39,6,10,7,Unknown,Neonate discharged to another hospital for neonatal aftercare, Emergency Room
+40,6,6,1,Unknown,Discharged/transferred to home with home health service, Physician Referral
+41,2,5,4,Urgent,Discharged/transferred to another type of inpatient care institution,Transfer from a hospital
+42,1,1,4,Emergency,Discharged to home,Transfer from a hospital
+43,2,1,6,Urgent,Discharged to home, Transfer from another health care facility
+44,2,1,20,Urgent,Discharged to home, Not Mapped
+45,1,6,5,Emergency,Discharged/transferred to home with home health service, Transfer from a Skilled Nursing Facility (SNF)
+46,2,6,20,Urgent,Discharged/transferred to home with home health service, Not Mapped
+47,1,3,20,Emergency,Discharged/transferred to SNF, Not Mapped
+48,1,1,20,Emergency,Discharged to home, Not Mapped
+49,2,11,20,Urgent,Expired, Not Mapped
+50,6,6,7,Unknown,Discharged/transferred to home with home health service, Emergency Room
+51,2,2,4,Urgent,Discharged/transferred to another short term hospital,Transfer from a hospital
+52,6,11,7,Unknown,Expired, Emergency Room
+53,6,1,2,Unknown,Discharged to home,Clinic Referral
+54,3,5,2,Elective,Discharged/transferred to another type of inpatient care institution,Clinic Referral
+55,3,3,2,Elective,Discharged/transferred to SNF,Clinic Referral
+56,1,6,1,Emergency,Discharged/transferred to home with home health service, Physician Referral
+57,2,3,20,Urgent,Discharged/transferred to SNF, Not Mapped
+58,6,2,7,Unknown,Discharged/transferred to another short term hospital, Emergency Room
+59,1,2,1,Emergency,Discharged/transferred to another short term hospital, Physician Referral
+60,2,2,1,Urgent,Discharged/transferred to another short term hospital, Physician Referral
+61,1,4,5,Emergency,Discharged/transferred to ICF, Transfer from a Skilled Nursing Facility (SNF)
+62,1,11,1,Emergency,Expired, Physician Referral
+63,2,3,1,Urgent,Discharged/transferred to SNF, Physician Referral
+64,3,3,5,Elective,Discharged/transferred to SNF, Transfer from a Skilled Nursing Facility (SNF)
+65,6,2,3,Unknown,Discharged/transferred to another short term hospital,HMO Referral
+66,3,6,1,Elective,Discharged/transferred to home with home health service, Physician Referral
+67,3,2,1,Elective,Discharged/transferred to another short term hospital, Physician Referral
+68,6,1,17,Unknown,Discharged to home,Unknown
+69,3,11,1,Elective,Expired, Physician Referral
+70,1,7,1,Emergency,Left AMA, Physician Referral
+71,6,6,17,Unknown,Discharged/transferred to home with home health service,Unknown
+72,6,14,7,Unknown,Hospice / medical facility, Emergency Room
+73,6,10,1,Unknown,Neonate discharged to another hospital for neonatal aftercare, Physician Referral
+74,6,5,17,Unknown,Discharged/transferred to another type of inpatient care institution,Unknown
+75,1,5,1,Emergency,Discharged/transferred to another type of inpatient care institution, Physician Referral
+76,1,3,1,Emergency,Discharged/transferred to SNF, Physician Referral
+77,6,11,17,Unknown,Expired,Unknown
+78,2,11,1,Urgent,Expired, Physician Referral
+79,6,3,17,Unknown,Discharged/transferred to SNF,Unknown
+80,6,6,4,Unknown,Discharged/transferred to home with home health service,Transfer from a hospital
+81,6,4,7,Unknown,Discharged/transferred to ICF, Emergency Room
+82,2,5,1,Urgent,Discharged/transferred to another type of inpatient care institution, Physician Referral
+83,2,4,1,Urgent,Discharged/transferred to ICF, Physician Referral
+84,6,3,5,Unknown,Discharged/transferred to SNF, Transfer from a Skilled Nursing Facility (SNF)
+85,3,6,5,Elective,Discharged/transferred to home with home health service, Transfer from a Skilled Nursing Facility (SNF)
+86,1,11,8,Emergency,Expired, Court/Law Enforcement
+87,6,3,4,Unknown,Discharged/transferred to SNF,Transfer from a hospital
+88,3,6,20,Elective,Discharged/transferred to home with home health service, Not Mapped
+89,6,2,17,Unknown,Discharged/transferred to another short term hospital,Unknown
+90,6,3,2,Unknown,Discharged/transferred to SNF,Clinic Referral
+91,1,6,2,Emergency,Discharged/transferred to home with home health service,Clinic Referral
+92,2,3,4,Urgent,Discharged/transferred to SNF,Transfer from a hospital
+93,3,4,20,Elective,Discharged/transferred to ICF, Not Mapped
+94,3,5,1,Elective,Discharged/transferred to another type of inpatient care institution, Physician Referral
+95,4,1,4,Newborn,Discharged to home,Transfer from a hospital
+96,1,4,7,Emergency,Discharged/transferred to ICF, Emergency Room
+97,4,6,4,Newborn,Discharged/transferred to home with home health service,Transfer from a hospital
+98,6,1,3,Unknown,Discharged to home,HMO Referral
+99,6,5,7,Unknown,Discharged/transferred to another type of inpatient care institution, Emergency Room
+100,3,3,20,Elective,Discharged/transferred to SNF, Not Mapped
+101,5,3,17,Not Available,Discharged/transferred to SNF,Unknown
+102,5,1,17,Not Available,Discharged to home,Unknown
+103,1,6,17,Emergency,Discharged/transferred to home with home health service,Unknown
+104,2,2,7,Urgent,Discharged/transferred to another short term hospital, Emergency Room
+105,5,6,17,Not Available,Discharged/transferred to home with home health service,Unknown
+106,5,5,17,Not Available,Discharged/transferred to another type of inpatient care institution,Unknown
+107,5,2,17,Not Available,Discharged/transferred to another short term hospital,Unknown
+108,6,1,4,Unknown,Discharged to home,Transfer from a hospital
+109,5,11,17,Not Available,Expired,Unknown
+110,1,1,17,Emergency,Discharged to home,Unknown
+111,1,3,17,Emergency,Discharged/transferred to SNF,Unknown
+112,6,2,1,Unknown,Discharged/transferred to another short term hospital, Physician Referral
+113,6,11,6,Unknown,Expired, Transfer from another health care facility
+114,1,11,5,Emergency,Expired, Transfer from a Skilled Nursing Facility (SNF)
+115,2,1,17,Urgent,Discharged to home,Unknown
+116,6,3,6,Unknown,Discharged/transferred to SNF, Transfer from another health care facility
+117,6,18,4,Unknown,Unknown,Transfer from a hospital
+118,2,8,2,Urgent,Discharged/transferred to home under care of Home IV provider,Clinic Referral
+119,1,8,7,Emergency,Discharged/transferred to home under care of Home IV provider, Emergency Room
+120,6,7,7,Unknown,Left AMA, Emergency Room
+121,2,3,17,Urgent,Discharged/transferred to SNF,Unknown
+122,3,14,1,Elective,Hospice / medical facility, Physician Referral
+123,3,1,17,Elective,Discharged to home,Unknown
+124,3,11,4,Elective,Expired,Transfer from a hospital
+125,1,5,5,Emergency,Discharged/transferred to another type of inpatient care institution, Transfer from a Skilled Nursing Facility (SNF)
+126,1,11,17,Emergency,Expired,Unknown
+127,1,1,3,Emergency,Discharged to home,HMO Referral
+128,2,1,3,Urgent,Discharged to home,HMO Referral
+129,1,5,6,Emergency,Discharged/transferred to another type of inpatient care institution, Transfer from another health care facility
+130,1,3,5,Emergency,Discharged/transferred to SNF, Transfer from a Skilled Nursing Facility (SNF)
+131,2,6,17,Urgent,Discharged/transferred to home with home health service,Unknown
+132,6,5,4,Unknown,Discharged/transferred to another type of inpatient care institution,Transfer from a hospital
+133,3,6,3,Elective,Discharged/transferred to home with home health service,HMO Referral
+134,2,8,1,Urgent,Discharged/transferred to home under care of Home IV provider, Physician Referral
+135,2,8,4,Urgent,Discharged/transferred to home under care of Home IV provider,Transfer from a hospital
+136,2,5,20,Urgent,Discharged/transferred to another type of inpatient care institution, Not Mapped
+137,1,6,4,Emergency,Discharged/transferred to home with home health service,Transfer from a hospital
+138,3,5,3,Elective,Discharged/transferred to another type of inpatient care institution,HMO Referral
+139,2,7,7,Urgent,Left AMA, Emergency Room
+140,2,3,5,Urgent,Discharged/transferred to SNF, Transfer from a Skilled Nursing Facility (SNF)
+141,1,1,2,Emergency,Discharged to home,Clinic Referral
+142,6,6,6,Unknown,Discharged/transferred to home with home health service, Transfer from another health care facility
+143,6,7,1,Unknown,Left AMA, Physician Referral
+144,3,1,3,Elective,Discharged to home,HMO Referral
+145,2,5,6,Urgent,Discharged/transferred to another type of inpatient care institution, Transfer from another health care facility
+146,2,7,2,Urgent,Left AMA,Clinic Referral
+147,2,2,20,Urgent,Discharged/transferred to another short term hospital, Not Mapped
+148,2,4,6,Urgent,Discharged/transferred to ICF, Transfer from another health care facility
+149,2,3,7,Urgent,Discharged/transferred to SNF, Emergency Room
+150,1,14,7,Emergency,Hospice / medical facility, Emergency Room
+151,3,8,1,Elective,Discharged/transferred to home under care of Home IV provider, Physician Referral
+152,2,8,3,Urgent,Discharged/transferred to home under care of Home IV provider,HMO Referral
+153,6,18,5,Unknown,Unknown, Transfer from a Skilled Nursing Facility (SNF)
+154,5,6,4,Not Available,Discharged/transferred to home with home health service,Transfer from a hospital
+155,5,1,4,Not Available,Discharged to home,Transfer from a hospital
+156,3,6,17,Elective,Discharged/transferred to home with home health service,Unknown
+157,2,11,3,Urgent,Expired,HMO Referral
+158,2,11,17,Urgent,Expired,Unknown
+159,1,7,4,Emergency,Left AMA,Transfer from a hospital
+160,2,6,7,Urgent,Discharged/transferred to home with home health service, Emergency Room
+161,2,1,8,Urgent,Discharged to home, Court/Law Enforcement
+162,1,2,17,Emergency,Discharged/transferred to another short term hospital,Unknown
+163,2,6,6,Urgent,Discharged/transferred to home with home health service, Transfer from another health care facility
+164,1,1,6,Emergency,Discharged to home, Transfer from another health care facility
+165,2,6,3,Urgent,Discharged/transferred to home with home health service,HMO Referral
+166,6,13,7,Unknown,Hospice / home, Emergency Room
+167,5,4,17,Not Available,Discharged/transferred to ICF,Unknown
+168,2,14,1,Urgent,Hospice / medical facility, Physician Referral
+169,2,4,4,Urgent,Discharged/transferred to ICF,Transfer from a hospital
+170,1,6,3,Emergency,Discharged/transferred to home with home health service,HMO Referral
+171,3,8,4,Elective,Discharged/transferred to home under care of Home IV provider,Transfer from a hospital
+172,1,5,4,Emergency,Discharged/transferred to another type of inpatient care institution,Transfer from a hospital
+173,2,7,1,Urgent,Left AMA, Physician Referral
+174,3,3,17,Elective,Discharged/transferred to SNF,Unknown
+175,3,3,6,Elective,Discharged/transferred to SNF, Transfer from another health care facility
+176,6,14,17,Unknown,Hospice / medical facility,Unknown
+177,2,4,7,Urgent,Discharged/transferred to ICF, Emergency Room
+178,2,5,3,Urgent,Discharged/transferred to another type of inpatient care institution,HMO Referral
+179,5,13,17,Not Available,Hospice / home,Unknown
+180,6,11,1,Unknown,Expired, Physician Referral
+181,1,1,5,Emergency,Discharged to home, Transfer from a Skilled Nursing Facility (SNF)
+182,1,3,4,Emergency,Discharged/transferred to SNF,Transfer from a hospital
+183,1,5,17,Emergency,Discharged/transferred to another type of inpatient care institution,Unknown
+184,3,5,6,Elective,Discharged/transferred to another type of inpatient care institution, Transfer from another health care facility
+185,1,18,7,Emergency,Unknown, Emergency Room
+186,8,1,7,Not Mapped,Discharged to home, Emergency Room
+187,5,1,1,Not Available,Discharged to home, Physician Referral
+188,3,18,4,Elective,Unknown,Transfer from a hospital
+189,2,11,7,Urgent,Expired, Emergency Room
+190,1,2,6,Emergency,Discharged/transferred to another short term hospital, Transfer from another health care facility
+191,2,18,1,Urgent,Unknown, Physician Referral
+192,1,18,4,Emergency,Unknown,Transfer from a hospital
+193,8,1,2,Not Mapped,Discharged to home,Clinic Referral
+194,3,18,1,Elective,Unknown, Physician Referral
+195,1,14,5,Emergency,Hospice / medical facility, Transfer from a Skilled Nursing Facility (SNF)
+196,2,18,6,Urgent,Unknown, Transfer from another health care facility
+197,2,18,4,Urgent,Unknown,Transfer from a hospital
+198,2,18,2,Urgent,Unknown,Clinic Referral
+199,1,6,6,Emergency,Discharged/transferred to home with home health service, Transfer from another health care facility
+200,1,18,5,Emergency,Unknown, Transfer from a Skilled Nursing Facility (SNF)
+201,1,18,1,Emergency,Unknown, Physician Referral
+202,5,7,17,Not Available,Left AMA,Unknown
+203,8,1,1,Not Mapped,Discharged to home, Physician Referral
+204,1,18,3,Emergency,Unknown,HMO Referral
+205,2,18,3,Urgent,Unknown,HMO Referral
+206,3,18,3,Elective,Unknown,HMO Referral
+207,1,18,6,Emergency,Unknown, Transfer from another health care facility
+208,3,7,1,Elective,Left AMA, Physician Referral
+209,6,18,17,Unknown,Unknown,Unknown
+210,6,4,1,Unknown,Discharged/transferred to ICF, Physician Referral
+211,6,11,5,Unknown,Expired, Transfer from a Skilled Nursing Facility (SNF)
+212,3,1,7,Elective,Discharged to home, Emergency Room
+213,2,5,17,Urgent,Discharged/transferred to another type of inpatient care institution,Unknown
+214,3,18,2,Elective,Unknown,Clinic Referral
+215,3,18,5,Elective,Unknown, Transfer from a Skilled Nursing Facility (SNF)
+216,2,18,5,Urgent,Unknown, Transfer from a Skilled Nursing Facility (SNF)
+217,1,11,4,Emergency,Expired,Transfer from a hospital
+218,2,2,17,Urgent,Discharged/transferred to another short term hospital,Unknown
+219,3,4,1,Elective,Discharged/transferred to ICF, Physician Referral
+220,1,18,2,Emergency,Unknown,Clinic Referral
+221,1,4,1,Emergency,Discharged/transferred to ICF, Physician Referral
+222,5,8,17,Not Available,Discharged/transferred to home under care of Home IV provider,Unknown
+223,2,12,1,Urgent,Still patient or expected to return for outpatient services, Physician Referral
+224,1,13,7,Emergency,Hospice / home, Emergency Room
+225,2,18,7,Urgent,Unknown, Emergency Room
+226,3,14,17,Elective,Hospice / medical facility,Unknown
+227,1,3,2,Emergency,Discharged/transferred to SNF,Clinic Referral
+228,5,18,1,Not Available,Unknown, Physician Referral
+229,8,6,2,Not Mapped,Discharged/transferred to home with home health service,Clinic Referral
+230,5,14,17,Not Available,Hospice / medical facility,Unknown
+231,3,1,5,Elective,Discharged to home, Transfer from a Skilled Nursing Facility (SNF)
+232,3,6,6,Elective,Discharged/transferred to home with home health service, Transfer from another health care facility
+233,2,2,8,Urgent,Discharged/transferred to another short term hospital, Court/Law Enforcement
+234,1,14,17,Emergency,Hospice / medical facility,Unknown
+235,3,2,6,Elective,Discharged/transferred to another short term hospital, Transfer from another health care facility
+236,5,16,17,Not Available,Discharged/transferred/referred another institution for outpatient services,Unknown
+237,1,2,4,Emergency,Discharged/transferred to another short term hospital,Transfer from a hospital
+238,5,17,17,Not Available,Discharged/transferred/referred to this institution for outpatient services,Unknown
+239,3,18,6,Elective,Unknown, Transfer from another health care facility
+240,2,22,7,Urgent,Discharged/transferred to another rehab fac including rehab units of a hospital ., Emergency Room
+241,1,22,7,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital ., Emergency Room
+242,6,23,7,Unknown,Discharged/transferred to a long term care hospital., Emergency Room
+243,1,17,17,Emergency,Discharged/transferred/referred to this institution for outpatient services,Unknown
+244,5,22,17,Not Available,Discharged/transferred to another rehab fac including rehab units of a hospital .,Unknown
+245,6,25,17,Unknown,Not Mapped,Unknown
+246,3,9,1,Elective,Admitted as an inpatient to this hospital, Physician Referral
+247,3,22,1,Elective,Discharged/transferred to another rehab fac including rehab units of a hospital ., Physician Referral
+248,6,23,1,Unknown,Discharged/transferred to a long term care hospital., Physician Referral
+249,1,3,6,Emergency,Discharged/transferred to SNF, Transfer from another health care facility
+250,2,25,1,Urgent,Not Mapped, Physician Referral
+251,6,1,8,Unknown,Discharged to home, Court/Law Enforcement
+252,2,13,1,Urgent,Hospice / home, Physician Referral
+253,2,22,6,Urgent,Discharged/transferred to another rehab fac including rehab units of a hospital ., Transfer from another health care facility
+254,2,14,17,Urgent,Hospice / medical facility,Unknown
+255,1,22,6,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital ., Transfer from another health care facility
+256,1,4,6,Emergency,Discharged/transferred to ICF, Transfer from another health care facility
+257,5,1,7,Not Available,Discharged to home, Emergency Room
+258,3,22,6,Elective,Discharged/transferred to another rehab fac including rehab units of a hospital ., Transfer from another health care facility
+259,2,22,4,Urgent,Discharged/transferred to another rehab fac including rehab units of a hospital .,Transfer from a hospital
+260,3,11,2,Elective,Expired,Clinic Referral
+261,2,22,1,Urgent,Discharged/transferred to another rehab fac including rehab units of a hospital ., Physician Referral
+262,3,23,1,Elective,Discharged/transferred to a long term care hospital., Physician Referral
+263,1,2,5,Emergency,Discharged/transferred to another short term hospital, Transfer from a Skilled Nursing Facility (SNF)
+264,3,3,3,Elective,Discharged/transferred to SNF,HMO Referral
+265,1,14,1,Emergency,Hospice / medical facility, Physician Referral
+266,1,23,7,Emergency,Discharged/transferred to a long term care hospital., Emergency Room
+267,3,22,4,Elective,Discharged/transferred to another rehab fac including rehab units of a hospital .,Transfer from a hospital
+268,2,14,7,Urgent,Hospice / medical facility, Emergency Room
+269,5,23,17,Not Available,Discharged/transferred to a long term care hospital.,Unknown
+270,2,1,5,Urgent,Discharged to home, Transfer from a Skilled Nursing Facility (SNF)
+271,2,5,7,Urgent,Discharged/transferred to another type of inpatient care institution, Emergency Room
+272,6,23,17,Unknown,Discharged/transferred to a long term care hospital.,Unknown
+273,6,11,4,Unknown,Expired,Transfer from a hospital
+274,6,22,17,Unknown,Discharged/transferred to another rehab fac including rehab units of a hospital .,Unknown
+275,2,22,2,Urgent,Discharged/transferred to another rehab fac including rehab units of a hospital .,Clinic Referral
+276,1,12,1,Emergency,Still patient or expected to return for outpatient services, Physician Referral
+277,3,7,4,Elective,Left AMA,Transfer from a hospital
+278,2,3,6,Urgent,Discharged/transferred to SNF, Transfer from another health care facility
+279,2,14,6,Urgent,Hospice / medical facility, Transfer from another health care facility
+280,1,22,4,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital .,Transfer from a hospital
+281,1,22,2,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital .,Clinic Referral
+282,1,4,4,Emergency,Discharged/transferred to ICF,Transfer from a hospital
+283,6,2,4,Unknown,Discharged/transferred to another short term hospital,Transfer from a hospital
+284,3,2,5,Elective,Discharged/transferred to another short term hospital, Transfer from a Skilled Nursing Facility (SNF)
+285,1,8,17,Emergency,Discharged/transferred to home under care of Home IV provider,Unknown
+286,2,1,9,Urgent,Discharged to home, Not Available
+287,2,13,7,Urgent,Hospice / home, Emergency Room
+288,3,22,2,Elective,Discharged/transferred to another rehab fac including rehab units of a hospital .,Clinic Referral
+289,3,23,4,Elective,Discharged/transferred to a long term care hospital.,Transfer from a hospital
+290,1,7,6,Emergency,Left AMA, Transfer from another health care facility
+291,3,6,9,Elective,Discharged/transferred to home with home health service, Not Available
+292,1,11,6,Emergency,Expired, Transfer from another health care facility
+293,1,5,8,Emergency,Discharged/transferred to another type of inpatient care institution, Court/Law Enforcement
+294,3,4,4,Elective,Discharged/transferred to ICF,Transfer from a hospital
+295,2,5,5,Urgent,Discharged/transferred to another type of inpatient care institution, Transfer from a Skilled Nursing Facility (SNF)
+296,1,8,4,Emergency,Discharged/transferred to home under care of Home IV provider,Transfer from a hospital
+297,3,2,17,Elective,Discharged/transferred to another short term hospital,Unknown
+298,1,22,17,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital .,Unknown
+299,1,4,17,Emergency,Discharged/transferred to ICF,Unknown
+300,2,2,9,Urgent,Discharged/transferred to another short term hospital, Not Available
+301,3,1,6,Elective,Discharged to home, Transfer from another health care facility
+302,8,7,7,Not Mapped,Left AMA, Emergency Room
+303,1,13,6,Emergency,Hospice / home, Transfer from another health care facility
+304,1,1,8,Emergency,Discharged to home, Court/Law Enforcement
+305,6,8,17,Unknown,Discharged/transferred to home under care of Home IV provider,Unknown
+306,2,17,17,Urgent,Discharged/transferred/referred to this institution for outpatient services,Unknown
+307,1,13,17,Emergency,Hospice / home,Unknown
+308,1,23,4,Emergency,Discharged/transferred to a long term care hospital.,Transfer from a hospital
+309,3,6,7,Elective,Discharged/transferred to home with home health service, Emergency Room
+310,1,20,17,Emergency,"Expired in a medical facility. Medicaid only, hospice.",Unknown
+311,3,4,6,Elective,Discharged/transferred to ICF, Transfer from another health care facility
+312,2,3,9,Urgent,Discharged/transferred to SNF, Not Available
+313,2,23,1,Urgent,Discharged/transferred to a long term care hospital., Physician Referral
+314,1,15,7,Emergency,Discharged/transferred within this institution to Medicare approved swing bed, Emergency Room
+315,6,22,1,Unknown,Discharged/transferred to another rehab fac including rehab units of a hospital ., Physician Referral
+316,1,25,7,Emergency,Not Mapped, Emergency Room
+317,5,1,6,Not Available,Discharged to home, Transfer from another health care facility
+318,3,23,6,Elective,Discharged/transferred to a long term care hospital., Transfer from another health care facility
+319,6,20,1,Unknown,"Expired in a medical facility. Medicaid only, hospice.", Physician Referral
+320,2,15,5,Urgent,Discharged/transferred within this institution to Medicare approved swing bed, Transfer from a Skilled Nursing Facility (SNF)
+321,6,9,7,Unknown,Admitted as an inpatient to this hospital, Emergency Room
+322,3,3,7,Elective,Discharged/transferred to SNF, Emergency Room
+323,3,2,7,Elective,Discharged/transferred to another short term hospital, Emergency Room
+324,3,5,7,Elective,Discharged/transferred to another type of inpatient care institution, Emergency Room
+325,3,13,7,Elective,Hospice / home, Emergency Room
+326,6,7,17,Unknown,Left AMA,Unknown
+327,2,23,4,Urgent,Discharged/transferred to a long term care hospital.,Transfer from a hospital
+328,3,22,7,Elective,Discharged/transferred to another rehab fac including rehab units of a hospital ., Emergency Room
+329,8,6,7,Not Mapped,Discharged/transferred to home with home health service, Emergency Room
+330,8,6,1,Not Mapped,Discharged/transferred to home with home health service, Physician Referral
+331,2,9,7,Urgent,Admitted as an inpatient to this hospital, Emergency Room
+332,4,1,14,Newborn,Discharged to home, Extramural Birth
+333,1,23,17,Emergency,Discharged/transferred to a long term care hospital.,Unknown
+334,2,5,9,Urgent,Discharged/transferred to another type of inpatient care institution, Not Available
+335,8,3,7,Not Mapped,Discharged/transferred to SNF, Emergency Room
+336,3,13,1,Elective,Hospice / home, Physician Referral
+337,1,23,5,Emergency,Discharged/transferred to a long term care hospital., Transfer from a Skilled Nursing Facility (SNF)
+338,2,15,7,Urgent,Discharged/transferred within this institution to Medicare approved swing bed, Emergency Room
+339,1,24,7,Emergency,Discharged/transferred to a nursing facility certified under Medicaid but not certified under Medicare., Emergency Room
+340,6,22,4,Unknown,Discharged/transferred to another rehab fac including rehab units of a hospital .,Transfer from a hospital
+341,3,2,2,Elective,Discharged/transferred to another short term hospital,Clinic Referral
+342,3,15,1,Elective,Discharged/transferred within this institution to Medicare approved swing bed, Physician Referral
+343,8,8,4,Not Mapped,Discharged/transferred to home under care of Home IV provider,Transfer from a hospital
+344,8,8,7,Not Mapped,Discharged/transferred to home under care of Home IV provider, Emergency Room
+345,8,2,7,Not Mapped,Discharged/transferred to another short term hospital, Emergency Room
+346,3,4,7,Elective,Discharged/transferred to ICF, Emergency Room
+347,3,7,7,Elective,Left AMA, Emergency Room
+348,3,11,7,Elective,Expired, Emergency Room
+349,8,3,1,Not Mapped,Discharged/transferred to SNF, Physician Referral
+350,3,25,1,Elective,Not Mapped, Physician Referral
+351,6,22,7,Unknown,Discharged/transferred to another rehab fac including rehab units of a hospital ., Emergency Room
+352,8,1,4,Not Mapped,Discharged to home,Transfer from a hospital
+353,2,28,1,Urgent,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital, Physician Referral
+354,3,28,1,Elective,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital, Physician Referral
+355,1,13,2,Emergency,Hospice / home,Clinic Referral
+356,6,23,5,Unknown,Discharged/transferred to a long term care hospital., Transfer from a Skilled Nursing Facility (SNF)
+357,3,8,7,Elective,Discharged/transferred to home under care of Home IV provider, Emergency Room
+358,2,8,7,Urgent,Discharged/transferred to home under care of Home IV provider, Emergency Room
+359,1,15,1,Emergency,Discharged/transferred within this institution to Medicare approved swing bed, Physician Referral
+360,6,18,7,Unknown,Unknown, Emergency Room
+361,2,15,1,Urgent,Discharged/transferred within this institution to Medicare approved swing bed, Physician Referral
+362,1,3,10,Emergency,Discharged/transferred to SNF, Transfer from critial access hospital
+363,1,28,7,Emergency,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital, Emergency Room
+364,1,28,1,Emergency,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital, Physician Referral
+365,5,6,1,Not Available,Discharged/transferred to home with home health service, Physician Referral
+366,5,3,1,Not Available,Discharged/transferred to SNF, Physician Referral
+367,5,2,1,Not Available,Discharged/transferred to another short term hospital, Physician Referral
+368,1,19,7,Emergency,"Expired at home. Medicaid only, hospice.", Emergency Room
+369,1,23,1,Emergency,Discharged/transferred to a long term care hospital., Physician Referral
+370,5,11,1,Not Available,Expired, Physician Referral
+371,7,2,7,Trauma Center,Discharged/transferred to another short term hospital, Emergency Room
+372,5,28,1,Not Available,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital, Physician Referral
+373,5,5,1,Not Available,Discharged/transferred to another type of inpatient care institution, Physician Referral
+374,3,4,2,Elective,Discharged/transferred to ICF,Clinic Referral
+375,5,23,1,Not Available,Discharged/transferred to a long term care hospital., Physician Referral
+376,1,22,1,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital ., Physician Referral
+377,8,6,4,Not Mapped,Discharged/transferred to home with home health service,Transfer from a hospital
+378,5,14,1,Not Available,Hospice / medical facility, Physician Referral
+379,4,1,7,Newborn,Discharged to home, Emergency Room
+380,5,4,1,Not Available,Discharged/transferred to ICF, Physician Referral
+381,5,7,1,Not Available,Left AMA, Physician Referral
+382,1,13,1,Emergency,Hospice / home, Physician Referral
+383,5,3,7,Not Available,Discharged/transferred to SNF, Emergency Room
+384,4,6,1,Newborn,Discharged/transferred to home with home health service, Physician Referral
+385,1,28,4,Emergency,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital,Transfer from a hospital
+386,7,6,7,Trauma Center,Discharged/transferred to home with home health service, Emergency Room
+387,1,27,7,Emergency,Discharged/transferred to a federal health care facility., Emergency Room
+388,2,2,5,Urgent,Discharged/transferred to another short term hospital, Transfer from a Skilled Nursing Facility (SNF)
+389,5,9,1,Not Available,Admitted as an inpatient to this hospital, Physician Referral
+390,1,2,3,Emergency,Discharged/transferred to another short term hospital,HMO Referral
+391,1,22,3,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital .,HMO Referral
+392,1,4,2,Emergency,Discharged/transferred to ICF,Clinic Referral
+393,2,4,2,Urgent,Discharged/transferred to ICF,Clinic Referral
+394,1,11,2,Emergency,Expired,Clinic Referral
+395,1,7,2,Emergency,Left AMA,Clinic Referral
+396,1,23,2,Emergency,Discharged/transferred to a long term care hospital.,Clinic Referral
+397,1,15,2,Emergency,Discharged/transferred within this institution to Medicare approved swing bed,Clinic Referral
+398,2,2,2,Urgent,Discharged/transferred to another short term hospital,Clinic Referral
+399,1,9,7,Emergency,Admitted as an inpatient to this hospital, Emergency Room
+400,1,2,2,Emergency,Discharged/transferred to another short term hospital,Clinic Referral
+401,1,28,2,Emergency,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital,Clinic Referral
+402,1,24,2,Emergency,Discharged/transferred to a nursing facility certified under Medicaid but not certified under Medicare.,Clinic Referral
+403,7,3,7,Trauma Center,Discharged/transferred to SNF, Emergency Room
+404,3,5,5,Elective,Discharged/transferred to another type of inpatient care institution, Transfer from a Skilled Nursing Facility (SNF)
+405,3,11,5,Elective,Expired, Transfer from a Skilled Nursing Facility (SNF)
+406,2,23,7,Urgent,Discharged/transferred to a long term care hospital., Emergency Room
+407,5,28,7,Not Available,Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital, Emergency Room
+408,2,23,2,Urgent,Discharged/transferred to a long term care hospital.,Clinic Referral
+409,1,27,5,Emergency,Discharged/transferred to a federal health care facility., Transfer from a Skilled Nursing Facility (SNF)
+410,3,13,4,Elective,Hospice / home,Transfer from a hospital
+411,2,14,4,Urgent,Hospice / medical facility,Transfer from a hospital
+412,5,6,7,Not Available,Discharged/transferred to home with home health service, Emergency Room
+413,2,24,1,Urgent,Discharged/transferred to a nursing facility certified under Medicaid but not certified under Medicare., Physician Referral
+414,7,22,7,Trauma Center,Discharged/transferred to another rehab fac including rehab units of a hospital ., Emergency Room
+415,1,13,5,Emergency,Hospice / home, Transfer from a Skilled Nursing Facility (SNF)
+416,1,1,10,Emergency,Discharged to home, Transfer from critial access hospital
+417,2,6,5,Urgent,Discharged/transferred to home with home health service, Transfer from a Skilled Nursing Facility (SNF)
+418,2,24,7,Urgent,Discharged/transferred to a nursing facility certified under Medicaid but not certified under Medicare., Emergency Room
+419,2,4,5,Urgent,Discharged/transferred to ICF, Transfer from a Skilled Nursing Facility (SNF)
+420,2,19,7,Urgent,"Expired at home. Medicaid only, hospice.", Emergency Room
+421,2,7,4,Urgent,Left AMA,Transfer from a hospital
+422,1,27,2,Emergency,Discharged/transferred to a federal health care facility.,Clinic Referral
+423,6,9,1,Unknown,Admitted as an inpatient to this hospital, Physician Referral
+424,2,13,4,Urgent,Hospice / home,Transfer from a hospital
+425,2,1,10,Urgent,Discharged to home, Transfer from critial access hospital
+426,7,1,7,Trauma Center,Discharged to home, Emergency Room
+427,3,13,6,Elective,Hospice / home, Transfer from another health care facility
+428,3,24,1,Elective,Discharged/transferred to a nursing facility certified under Medicaid but not certified under Medicare., Physician Referral
+429,6,6,2,Unknown,Discharged/transferred to home with home health service,Clinic Referral
+430,5,13,1,Not Available,Hospice / home, Physician Referral
+431,3,1,22,Elective,Discharged to home, Transfer from hospital inpt/same fac reslt in a sep claim
+432,2,25,7,Urgent,Not Mapped, Emergency Room
+433,7,11,7,Trauma Center,Expired, Emergency Room
+434,3,19,1,Elective,"Expired at home. Medicaid only, hospice.", Physician Referral
+435,5,2,7,Not Available,Discharged/transferred to another short term hospital, Emergency Room
+436,5,23,7,Not Available,Discharged/transferred to a long term care hospital., Emergency Room
+437,5,22,7,Not Available,Discharged/transferred to another rehab fac including rehab units of a hospital ., Emergency Room
+438,1,6,10,Emergency,Discharged/transferred to home with home health service, Transfer from critial access hospital
+439,8,25,7,Not Mapped,Not Mapped, Emergency Room
+440,3,14,4,Elective,Hospice / medical facility,Transfer from a hospital
+441,1,14,4,Emergency,Hospice / medical facility,Transfer from a hospital
+442,2,9,1,Urgent,Admitted as an inpatient to this hospital, Physician Referral
+443,3,18,17,Elective,Unknown,Unknown
+444,3,14,7,Elective,Hospice / medical facility, Emergency Room
+445,1,3,3,Emergency,Discharged/transferred to SNF,HMO Referral
+446,1,23,6,Emergency,Discharged/transferred to a long term care hospital., Transfer from another health care facility
+447,4,1,1,Newborn,Discharged to home, Physician Referral
+448,1,1,14,Emergency,Discharged to home, Extramural Birth
+449,1,1,11,Emergency,Discharged to home,Normal Delivery
+450,5,7,7,Not Available,Left AMA, Emergency Room
+451,3,1,11,Elective,Discharged to home,Normal Delivery
+452,3,3,9,Elective,Discharged/transferred to SNF, Not Available
+453,3,11,6,Elective,Expired, Transfer from another health care facility
+454,3,6,22,Elective,Discharged/transferred to home with home health service, Transfer from hospital inpt/same fac reslt in a sep claim
+455,3,14,5,Elective,Hospice / medical facility, Transfer from a Skilled Nursing Facility (SNF)
+456,3,1,8,Elective,Discharged to home, Court/Law Enforcement
+457,3,22,5,Elective,Discharged/transferred to another rehab fac including rehab units of a hospital ., Transfer from a Skilled Nursing Facility (SNF)
+458,2,5,8,Urgent,Discharged/transferred to another type of inpatient care institution, Court/Law Enforcement
+459,1,6,25,Emergency,Discharged/transferred to home with home health service, Transfer from Ambulatory Surgery Center
+460,2,22,5,Urgent,Discharged/transferred to another rehab fac including rehab units of a hospital ., Transfer from a Skilled Nursing Facility (SNF)
+461,1,22,5,Emergency,Discharged/transferred to another rehab fac including rehab units of a hospital ., Transfer from a Skilled Nursing Facility (SNF)
+462,2,6,8,Urgent,Discharged/transferred to home with home health service, Court/Law Enforcement
+463,3,22,9,Elective,Discharged/transferred to another rehab fac including rehab units of a hospital ., Not Available
+464,1,14,6,Emergency,Hospice / medical facility, Transfer from another health care facility
+465,3,5,22,Elective,Discharged/transferred to another type of inpatient care institution, Transfer from hospital inpt/same fac reslt in a sep claim
+466,2,1,13,Urgent,Discharged to home, Sick Baby
+467,6,14,1,Unknown,Hospice / medical facility, Physician Referral
+468,3,4,5,Elective,Discharged/transferred to ICF, Transfer from a Skilled Nursing Facility (SNF)
+469,2,22,9,Urgent,Discharged/transferred to another rehab fac including rehab units of a hospital ., Not Available
+470,2,6,9,Urgent,Discharged/transferred to home with home health service, Not Available
+471,4,6,7,Newborn,Discharged/transferred to home with home health service, Emergency Room
+472,1,1,9,Emergency,Discharged to home, Not Available
+473,2,14,5,Urgent,Hospice / medical facility, Transfer from a Skilled Nursing Facility (SNF)
+474,1,1,25,Emergency,Discharged to home, Transfer from Ambulatory Surgery Center

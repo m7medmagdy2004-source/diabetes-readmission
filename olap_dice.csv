@@ -1,0 +1,5 @@
+,count,count,count,mean,mean,mean
+gender,Female,Male,Unknown/Invalid,Female,Male,Unknown/Invalid
+age,,,,,,
+[70-80),7421.0,6052.0,1.0,0.12316399407087994,0.12541308658294778,0.0
+[80-90),6093.0,3785.0,,0.12604628261939932,0.11651254953764861,

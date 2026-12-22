@@ -1,0 +1,6 @@
+antecedents,consequents,support,confidence,lift,kulczynski,imbalance_ratio
+A1C_tested=No & prior_inpatient=1 or more,readmit_30d=Yes,0.0504,0.1735,1.5238,0.3081,0.499
+prior_inpatient=1 or more,readmit_30d=Yes,0.0566,0.1699,1.4919,0.3335,0.5616
+A1C_tested=No & insulin=Yes,readmit_30d=Yes,0.0552,0.1298,1.1401,0.3074,0.6435
+A1C_tested=No & diabetes_med=Yes & insulin=Yes,readmit_30d=Yes,0.0552,0.1298,1.1401,0.3074,0.6435
+A1C_tested=No & age=60 and over & diabetes_med=Yes,readmit_30d=Yes,0.0551,0.1262,1.1084,0.305,0.6513

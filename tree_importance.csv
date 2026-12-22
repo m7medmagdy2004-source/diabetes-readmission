@@ -1,0 +1,9 @@
+,importance
+number_inpatient,0.6639
+discharge_disposition_id,0.2135
+number_diagnoses,0.0259
+n_diab_drugs,0.0218
+diag_group,0.0214
+number_emergency,0.0135
+num_medications,0.0106
+time_in_hospital,0.0074

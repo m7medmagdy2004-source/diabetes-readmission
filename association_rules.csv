@@ -1,0 +1,277 @@
+antecedents,consequents,support,confidence,lift,kulczynski,imbalance_ratio,medication_coding_link
+diabetes_med=No,insulin=No & med_change=No & readmit_30d=No,0.2053,0.9013,2.6599,0.7535,0.3075,True
+insulin=No & med_change=No & readmit_30d=No,diabetes_med=No,0.2053,0.6057,2.6599,0.7535,0.3075,True
+insulin=No & med_change=No & prior_inpatient=None,diabetes_med=No,0.1588,0.6053,2.6581,0.6514,0.1045,True
+diabetes_med=No,insulin=No & med_change=No & prior_inpatient=None,0.1588,0.6974,2.6581,0.6514,0.1045,True
+A1C_tested=No & insulin=No & med_change=No,diabetes_med=No,0.2001,0.6042,2.6533,0.7413,0.2881,True
+diabetes_med=No,A1C_tested=No & insulin=No & med_change=No,0.2001,0.8784,2.6533,0.7413,0.2881,True
+insulin=No & med_change=No,diabetes_med=No,0.2277,0.6025,2.6455,0.8012,0.3975,True
+diabetes_med=No,insulin=No & med_change=No,0.2277,1.0,2.6455,0.8012,0.3975,True
+diabetes_med=No & readmit_30d=No,insulin=No & med_change=No,0.2053,1.0,2.6455,0.7715,0.457,True
+A1C_tested=No & diabetes_med=No,insulin=No & med_change=No,0.2001,1.0,2.6455,0.7646,0.4708,True
+diabetes_med=No & prior_inpatient=None,insulin=No & med_change=No,0.1588,1.0,2.6455,0.7101,0.5798,True
+age=60 and over & diabetes_med=No,insulin=No & med_change=No,0.1528,1.0,2.6455,0.7022,0.5957,True
+admission=Emergency & diabetes_med=No,insulin=No & med_change=No,0.1227,1.0,2.6455,0.6623,0.6754,True
+diabetes_med=No & stay=Short,insulin=No & med_change=No,0.1221,1.0,2.6455,0.6615,0.6771,True
+diabetes_med=No & meds=Medium,insulin=No & med_change=No,0.106,1.0,2.6455,0.6402,0.7196,True
+diabetes_med=No & meds=Low,insulin=No & med_change=No,0.09,1.0,2.6455,0.619,0.762,True
+diabetes_med=No & stay=Medium,insulin=No & med_change=No,0.0771,1.0,2.6455,0.602,0.796,True
+diabetes_med=No,age=60 and over & insulin=No & med_change=No,0.1528,0.6711,2.538,0.6246,0.1082,True
+diabetes_med=No & prior_inpatient=None,insulin=No & readmit_30d=No,0.1477,0.93,2.2186,0.6412,0.6051,True
+age=60 and over & diabetes_med=No,A1C_tested=No & insulin=No,0.1364,0.8922,2.2019,0.6144,0.5985,True
+diabetes_med=No,A1C_tested=No & insulin=No & readmit_30d=No,0.18,0.7904,2.175,0.6429,0.33,True
+diabetes_med=No,A1C_tested=No & insulin=No,0.2001,0.8784,2.1678,0.6861,0.41,True
+diabetes_med=No & med_change=No,A1C_tested=No & insulin=No,0.2001,0.8784,2.1678,0.6861,0.41,True
+diabetes_med=No & readmit_30d=No,A1C_tested=No & insulin=No,0.18,0.8769,2.1641,0.6606,0.4645,True
+diabetes_med=No,insulin=No & readmit_30d=No,0.2053,0.9013,2.1502,0.6955,0.4335,True
+diabetes_med=No & med_change=No,insulin=No & readmit_30d=No,0.2053,0.9013,2.1502,0.6955,0.4335,True
+A1C_tested=No & diabetes_med=No,insulin=No & readmit_30d=No,0.18,0.8998,2.1466,0.6646,0.4989,True
+diabetes_med=No,insulin=No,0.2277,1.0,2.1421,0.7439,0.5122,True
+diabetes_med=No & med_change=No,insulin=No,0.2277,1.0,2.1421,0.7439,0.5122,True
+diabetes_med=No & readmit_30d=No,insulin=No,0.2053,1.0,2.1421,0.7198,0.5603,True
+diabetes_med=No & med_change=No & readmit_30d=No,insulin=No,0.2053,1.0,2.1421,0.7198,0.5603,True
+A1C_tested=No & diabetes_med=No,insulin=No,0.2001,1.0,2.1421,0.7143,0.5715,True
+A1C_tested=No & diabetes_med=No & med_change=No,insulin=No,0.2001,1.0,2.1421,0.7143,0.5715,True
+A1C_tested=No & diabetes_med=No & readmit_30d=No,insulin=No,0.18,1.0,2.1421,0.6928,0.6144,True
+diabetes_med=No & prior_inpatient=None,insulin=No,0.1588,1.0,2.1421,0.6701,0.6598,True
+diabetes_med=No & med_change=No & prior_inpatient=None,insulin=No,0.1588,1.0,2.1421,0.6701,0.6598,True
+age=60 and over & diabetes_med=No,insulin=No,0.1528,1.0,2.1421,0.6637,0.6726,True
+age=60 and over & diabetes_med=No & med_change=No,insulin=No,0.1528,1.0,2.1421,0.6637,0.6726,True
+diabetes_med=No & prior_inpatient=None & readmit_30d=No,insulin=No,0.1477,1.0,2.1421,0.6582,0.6836,True
+A1C_tested=No & diabetes_med=No & prior_inpatient=None,insulin=No,0.1373,1.0,2.1421,0.6471,0.7058,True
+age=60 and over & diabetes_med=No & readmit_30d=No,insulin=No,0.1369,1.0,2.1421,0.6466,0.7067,True
+A1C_tested=No & age=60 and over & diabetes_med=No,insulin=No,0.1364,1.0,2.1421,0.6461,0.7079,True
+admission=Emergency & diabetes_med=No,insulin=No,0.1227,1.0,2.1421,0.6314,0.7372,True
+admission=Emergency & diabetes_med=No & med_change=No,insulin=No,0.1227,1.0,2.1421,0.6314,0.7372,True
+diabetes_med=No & stay=Short,insulin=No,0.1221,1.0,2.1421,0.6307,0.7386,True
+diabetes_med=No & med_change=No & stay=Short,insulin=No,0.1221,1.0,2.1421,0.6307,0.7386,True
+diabetes_med=No & readmit_30d=No & stay=Short,insulin=No,0.1117,1.0,2.1421,0.6196,0.7608,True
+admission=Emergency & diabetes_med=No & readmit_30d=No,insulin=No,0.1095,1.0,2.1421,0.6173,0.7655,True
+A1C_tested=No & diabetes_med=No & stay=Short,insulin=No,0.1087,1.0,2.1421,0.6164,0.7671,True
+diabetes_med=No & meds=Medium,insulin=No,0.106,1.0,2.1421,0.6135,0.773,True
+diabetes_med=No & med_change=No & meds=Medium,insulin=No,0.106,1.0,2.1421,0.6135,0.773,True
+age=60 and over & diabetes_med=No & prior_inpatient=None,insulin=No,0.1054,1.0,2.1421,0.6129,0.7743,True
+A1C_tested=No & admission=Emergency & diabetes_med=No,insulin=No,0.1049,1.0,2.1421,0.6124,0.7753,True
+diabetes_med=No & meds=Medium & readmit_30d=No,insulin=No,0.0947,1.0,2.1421,0.6014,0.7971,True
+A1C_tested=No & diabetes_med=No & meds=Medium,insulin=No,0.0935,1.0,2.1421,0.6002,0.7997,True
+age=60 and over & diabetes_med=No,insulin=No & readmit_30d=No,0.1369,0.8959,2.1373,0.6113,0.6121,True
+diabetes_med=No & prior_inpatient=None,A1C_tested=No & insulin=No,0.1373,0.8647,2.1338,0.6018,0.5774,True
+diabetes_med=No & prior_inpatient=None,med_change=No & readmit_30d=No,0.1477,0.93,1.9469,0.6196,0.6523,True
+diabetes_med=No,A1C_tested=No & med_change=No & readmit_30d=No,0.18,0.7904,1.9278,0.6147,0.3982,True
+diabetes_med=No,A1C_tested=No & med_change=No,0.2001,0.8784,1.9057,0.6562,0.4773,True
+diabetes_med=No & insulin=No,A1C_tested=No & med_change=No,0.2001,0.8784,1.9057,0.6562,0.4773,True
+diabetes_med=No & readmit_30d=No,A1C_tested=No & med_change=No,0.18,0.8769,1.9025,0.6337,0.5259,True
+diabetes_med=No,med_change=No & readmit_30d=No,0.2053,0.9013,1.8869,0.6655,0.4997,True
+diabetes_med=No & insulin=No,med_change=No & readmit_30d=No,0.2053,0.9013,1.8869,0.6655,0.4997,True
+A1C_tested=No & diabetes_med=No,med_change=No & readmit_30d=No,0.18,0.8998,1.8837,0.6383,0.5578,True
+diabetes_med=No,med_change=No,0.2277,1.0,1.8666,0.7125,0.5749,True
+diabetes_med=No & insulin=No,med_change=No,0.2277,1.0,1.8666,0.7125,0.5749,True
+diabetes_med=No & readmit_30d=No,med_change=No,0.2053,1.0,1.8666,0.6916,0.6169,True
+diabetes_med=No & insulin=No & readmit_30d=No,med_change=No,0.2053,1.0,1.8666,0.6916,0.6169,True
+A1C_tested=No & diabetes_med=No,med_change=No,0.2001,1.0,1.8666,0.6867,0.6266,True
+A1C_tested=No & diabetes_med=No & insulin=No,med_change=No,0.2001,1.0,1.8666,0.6867,0.6266,True
+A1C_tested=No & diabetes_med=No & readmit_30d=No,med_change=No,0.18,1.0,1.8666,0.668,0.664,True
+diabetes_med=No & prior_inpatient=None,med_change=No,0.1588,1.0,1.8666,0.6482,0.7036,True
+diabetes_med=No & insulin=No & prior_inpatient=None,med_change=No,0.1588,1.0,1.8666,0.6482,0.7036,True
+age=60 and over & diabetes_med=No,med_change=No,0.1528,1.0,1.8666,0.6426,0.7147,True
+age=60 and over & diabetes_med=No & insulin=No,med_change=No,0.1528,1.0,1.8666,0.6426,0.7147,True
+diabetes_med=No & prior_inpatient=None & readmit_30d=No,med_change=No,0.1477,1.0,1.8666,0.6378,0.7243,True
+A1C_tested=No & diabetes_med=No & prior_inpatient=None,med_change=No,0.1373,1.0,1.8666,0.6282,0.7437,True
+age=60 and over & diabetes_med=No & readmit_30d=No,med_change=No,0.1369,1.0,1.8666,0.6278,0.7444,True
+A1C_tested=No & age=60 and over & diabetes_med=No,med_change=No,0.1364,1.0,1.8666,0.6273,0.7455,True
+admission=Emergency & diabetes_med=No,med_change=No,0.1227,1.0,1.8666,0.6145,0.771,True
+admission=Emergency & diabetes_med=No & insulin=No,med_change=No,0.1227,1.0,1.8666,0.6145,0.771,True
+diabetes_med=No & stay=Short,med_change=No,0.1221,1.0,1.8666,0.6139,0.7722,True
+diabetes_med=No & insulin=No & stay=Short,med_change=No,0.1221,1.0,1.8666,0.6139,0.7722,True
+diabetes_med=No & readmit_30d=No & stay=Short,med_change=No,0.1117,1.0,1.8666,0.6042,0.7915,True
+admission=Emergency & diabetes_med=No & readmit_30d=No,med_change=No,0.1095,1.0,1.8666,0.6022,0.7956,True
+A1C_tested=No & diabetes_med=No & stay=Short,med_change=No,0.1087,1.0,1.8666,0.6015,0.7971,True
+age=60 and over & med_change=No,A1C_tested=No & insulin=No,0.2354,0.6475,1.5979,0.6142,0.0782,True
+med_change=No & prior_inpatient=None,insulin=No & readmit_30d=No,0.2419,0.6656,1.5879,0.6213,0.1031,True
+A1C_tested=No & med_change=No & prior_inpatient=None,insulin=No,0.226,0.7361,1.5767,0.6101,0.2917,True
+A1C_tested=No & age=60 and over & med_change=No,insulin=No,0.2354,0.735,1.5745,0.6196,0.2657,True
+age=60 and over & med_change=No & readmit_30d=No,insulin=No,0.2354,0.7308,1.5653,0.6175,0.2615,True
+age=60 and over & insulin=No,A1C_tested=No & med_change=No,0.2354,0.7191,1.5601,0.6149,0.2417,True
+age=60 and over & med_change=No,insulin=No,0.2644,0.7274,1.5582,0.6469,0.1826,True
+insulin=No & prior_inpatient=None,med_change=No & readmit_30d=No,0.2419,0.7423,1.5541,0.6244,0.2703,True
+med_change=No & prior_inpatient=None & readmit_30d=No,insulin=No,0.2419,0.7237,1.5502,0.6209,0.2371,True
+A1C_tested=No & med_change=No & readmit_30d=No,insulin=No,0.2964,0.7229,1.5485,0.6789,0.0979,True
+insulin=No,A1C_tested=No & med_change=No & readmit_30d=No,0.2964,0.6349,1.5485,0.6789,0.0979,True
+med_change=No & prior_inpatient=None,insulin=No,0.2624,0.7219,1.5464,0.642,0.1821,True
+age=60 and over & med_change=No,insulin=No & readmit_30d=No,0.2354,0.6474,1.5445,0.6044,0.1016,True
+A1C_tested=No & med_change=No,insulin=No,0.3311,0.7182,1.5385,0.7137,0.0099,True
+insulin=No,A1C_tested=No & med_change=No,0.3311,0.7092,1.5385,0.7137,0.0099,True
+insulin=No & readmit_30d=No,A1C_tested=No & med_change=No,0.2964,0.7071,1.534,0.6751,0.0716,True
+A1C_tested=No & med_change=No,insulin=No & readmit_30d=No,0.2964,0.643,1.534,0.6751,0.0716,True
+med_change=No & readmit_30d=No,A1C_tested=No & insulin=No,0.2964,0.6205,1.5313,0.676,0.1235,True
+A1C_tested=No & insulin=No,med_change=No & readmit_30d=No,0.2964,0.7314,1.5313,0.676,0.1235,True
+age=60 and over & insulin=Yes,med_change=Yes,0.2421,0.7096,1.5284,0.6155,0.2185,True
+age=60 and over & diabetes_med=Yes & insulin=Yes,med_change=Yes,0.2421,0.7096,1.5284,0.6155,0.2185,True
+age=60 and over & insulin=Yes,diabetes_med=Yes & med_change=Yes,0.2421,0.7096,1.5284,0.6155,0.2185,True
+med_change=No,A1C_tested=No & insulin=No,0.3311,0.618,1.525,0.7175,0.214,True
+A1C_tested=No & insulin=No,med_change=No,0.3311,0.817,1.525,0.7175,0.214,True
+A1C_tested=No & insulin=No & readmit_30d=No,med_change=No,0.2964,0.8156,1.5224,0.6844,0.2859,True
+A1C_tested=No & age=60 and over & insulin=No,med_change=No,0.2354,0.8145,1.5203,0.6269,0.4187,True
+med_change=No & readmit_30d=No,insulin=No,0.3388,0.7094,1.5195,0.7176,0.0179,True
+insulin=No,med_change=No & readmit_30d=No,0.3388,0.7258,1.5195,0.7176,0.0179,True
+A1C_tested=No & insulin=No & prior_inpatient=None,med_change=No,0.226,0.8126,1.5168,0.6172,0.4382,True
+insulin=Yes,med_change=Yes,0.3754,0.7041,1.5167,0.7564,0.1108,True
+med_change=Yes,insulin=Yes,0.3754,0.8086,1.5167,0.7564,0.1108,True
+diabetes_med=Yes & insulin=Yes,med_change=Yes,0.3754,0.7041,1.5167,0.7564,0.1108,True
+diabetes_med=Yes & med_change=Yes,insulin=Yes,0.3754,0.8086,1.5167,0.7564,0.1108,True
+insulin=Yes,diabetes_med=Yes & med_change=Yes,0.3754,0.7041,1.5167,0.7564,0.1108,True
+med_change=Yes,diabetes_med=Yes & insulin=Yes,0.3754,0.8086,1.5167,0.7564,0.1108,True
+insulin=Yes & prior_inpatient=None,med_change=Yes,0.2399,0.7036,1.5156,0.6102,0.2181,True
+diabetes_med=Yes & insulin=Yes & prior_inpatient=None,med_change=Yes,0.2399,0.7036,1.5156,0.6102,0.2181,True
+insulin=Yes & prior_inpatient=None,diabetes_med=Yes & med_change=Yes,0.2399,0.7036,1.5156,0.6102,0.2181,True
+insulin=Yes & readmit_30d=No,med_change=Yes,0.3281,0.7027,1.5136,0.7047,0.0044,True
+diabetes_med=Yes & insulin=Yes & readmit_30d=No,med_change=Yes,0.3281,0.7027,1.5136,0.7047,0.0044,True
+insulin=Yes & readmit_30d=No,diabetes_med=Yes & med_change=Yes,0.3281,0.7027,1.5136,0.7047,0.0044,True
+med_change=Yes,insulin=Yes & readmit_30d=No,0.3281,0.7068,1.5136,0.7047,0.0044,True
+diabetes_med=Yes & med_change=Yes,insulin=Yes & readmit_30d=No,0.3281,0.7068,1.5136,0.7047,0.0044,True
+med_change=Yes,diabetes_med=Yes & insulin=Yes & readmit_30d=No,0.3281,0.7068,1.5136,0.7047,0.0044,True
+insulin=No,med_change=No,0.378,0.8097,1.5114,0.7576,0.1103,True
+med_change=No,insulin=No,0.378,0.7056,1.5114,0.7576,0.1103,True
+med_change=No,insulin=No & readmit_30d=No,0.3388,0.6325,1.5089,0.7204,0.1892,True
+insulin=No & readmit_30d=No,med_change=No,0.3388,0.8084,1.5089,0.7204,0.1892,True
+age=60 and over & insulin=No,med_change=No,0.2644,0.8079,1.508,0.6507,0.3482,True
+med_change=Yes & readmit_30d=No,insulin=Yes,0.3281,0.8034,1.5068,0.7094,0.2033,True
+insulin=Yes,med_change=Yes & readmit_30d=No,0.3281,0.6154,1.5068,0.7094,0.2033,True
+diabetes_med=Yes & med_change=Yes & readmit_30d=No,insulin=Yes,0.3281,0.8034,1.5068,0.7094,0.2033,True
+diabetes_med=Yes & insulin=Yes,med_change=Yes & readmit_30d=No,0.3281,0.6154,1.5068,0.7094,0.2033,True
+med_change=Yes & readmit_30d=No,diabetes_med=Yes & insulin=Yes,0.3281,0.8034,1.5068,0.7094,0.2033,True
+insulin=Yes,diabetes_med=Yes & med_change=Yes & readmit_30d=No,0.3281,0.6154,1.5068,0.7094,0.2033,True
+age=60 and over & insulin=No & readmit_30d=No,med_change=No,0.2354,0.8067,1.5058,0.623,0.4121,True
+age=60 and over & insulin=No,med_change=No & readmit_30d=No,0.2354,0.719,1.5053,0.6059,0.2639,True
+insulin=No & prior_inpatient=None & readmit_30d=No,med_change=No,0.2419,0.8059,1.5044,0.6287,0.3967,True
+insulin=No & prior_inpatient=None,med_change=No,0.2624,0.8052,1.5029,0.6474,0.3503,True
+A1C_tested=No & med_change=Yes,insulin=Yes,0.2954,0.7994,1.4993,0.6768,0.2693,True
+A1C_tested=No & diabetes_med=Yes & med_change=Yes,insulin=Yes,0.2954,0.7994,1.4993,0.6768,0.2693,True
+A1C_tested=No & med_change=Yes,diabetes_med=Yes & insulin=Yes,0.2954,0.7994,1.4993,0.6768,0.2693,True
+A1C_tested=No & insulin=Yes,med_change=Yes,0.2954,0.6946,1.4962,0.6655,0.0656,True
+med_change=Yes,A1C_tested=No & insulin=Yes,0.2954,0.6364,1.4962,0.6655,0.0656,True
+A1C_tested=No & diabetes_med=Yes & insulin=Yes,med_change=Yes,0.2954,0.6946,1.4962,0.6655,0.0656,True
+A1C_tested=No & insulin=Yes,diabetes_med=Yes & med_change=Yes,0.2954,0.6946,1.4962,0.6655,0.0656,True
+diabetes_med=Yes & med_change=Yes,A1C_tested=No & insulin=Yes,0.2954,0.6364,1.4962,0.6655,0.0656,True
+med_change=Yes,A1C_tested=No & diabetes_med=Yes & insulin=Yes,0.2954,0.6364,1.4962,0.6655,0.0656,True
+A1C_tested=No & insulin=Yes & readmit_30d=No,med_change=Yes,0.2565,0.6931,1.4928,0.6228,0.163,True
+age=60 and over & med_change=Yes,insulin=Yes,0.2421,0.7938,1.4889,0.6239,0.3828,True
+age=60 and over & diabetes_med=Yes & med_change=Yes,insulin=Yes,0.2421,0.7938,1.4889,0.6239,0.3828,True
+age=60 and over & med_change=Yes,diabetes_med=Yes & insulin=Yes,0.2421,0.7938,1.4889,0.6239,0.3828,True
+A1C_tested=No & med_change=Yes & readmit_30d=No,insulin=Yes,0.2565,0.7929,1.4871,0.637,0.3493,True
+A1C_tested=No & med_change=Yes,insulin=Yes & readmit_30d=No,0.2565,0.694,1.4863,0.6216,0.1678,True
+med_change=Yes & prior_inpatient=None,insulin=Yes,0.2399,0.7907,1.4831,0.6204,0.3851,True
+diabetes_med=Yes & med_change=Yes & prior_inpatient=None,insulin=Yes,0.2399,0.7907,1.4831,0.6204,0.3851,True
+med_change=Yes & prior_inpatient=None,diabetes_med=Yes & insulin=Yes,0.2399,0.7907,1.4831,0.6204,0.3851,True
+A1C_tested=No & insulin=Yes,med_change=Yes & readmit_30d=No,0.2565,0.6031,1.4765,0.6155,0.0292,True
+med_change=Yes & readmit_30d=No,A1C_tested=No & insulin=Yes,0.2565,0.628,1.4765,0.6155,0.0292,True
+insulin=Yes & prior_inpatient=None,diabetes_med=Yes & readmit_30d=No,0.3094,0.9074,1.3328,0.6809,0.4771,True
+med_change=Yes & prior_inpatient=None,diabetes_med=Yes & readmit_30d=No,0.2753,0.9074,1.3327,0.6559,0.5324,True
+med_change=Yes & readmit_30d=No,diabetes_med=Yes & prior_inpatient=None,0.2753,0.674,1.3268,0.608,0.1553,True
+admission=Emergency & diabetes_med=Yes,insulin=Yes,0.2858,0.7065,1.3252,0.6213,0.1974,True
+age=60 and over & insulin=Yes,A1C_tested=No & diabetes_med=Yes,0.2839,0.832,1.3196,0.6411,0.4206,True
+age=60 and over & med_change=Yes,A1C_tested=No & diabetes_med=Yes,0.2526,0.8283,1.3138,0.6145,0.4767,True
+insulin=Yes & readmit_30d=No,diabetes_med=Yes & prior_inpatient=None,0.3094,0.6626,1.3044,0.6359,0.0617,True
+diabetes_med=Yes & prior_inpatient=None,insulin=Yes & readmit_30d=No,0.3094,0.6091,1.3044,0.6359,0.0617,True
+insulin=Yes,diabetes_med=Yes,0.5332,1.0,1.2949,0.8452,0.3096,True
+diabetes_med=Yes,insulin=Yes,0.5332,0.6904,1.2949,0.8452,0.3096,True
+insulin=Yes & readmit_30d=No,diabetes_med=Yes,0.4669,1.0,1.2949,0.8023,0.3954,True
+diabetes_med=Yes,insulin=Yes & readmit_30d=No,0.4669,0.6046,1.2949,0.8023,0.3954,True
+med_change=Yes,diabetes_med=Yes,0.4643,1.0,1.2949,0.8006,0.3988,True
+diabetes_med=Yes,med_change=Yes,0.4643,0.6012,1.2949,0.8006,0.3988,True
+A1C_tested=No & insulin=Yes,diabetes_med=Yes,0.4253,1.0,1.2949,0.7754,0.4493,True
+med_change=Yes & readmit_30d=No,diabetes_med=Yes,0.4084,1.0,1.2949,0.7644,0.4711,True
+insulin=Yes & med_change=Yes,diabetes_med=Yes,0.3754,1.0,1.2949,0.7431,0.5139,True
+A1C_tested=No & insulin=Yes & readmit_30d=No,diabetes_med=Yes,0.3701,1.0,1.2949,0.7396,0.5208,True
+A1C_tested=No & med_change=Yes,diabetes_med=Yes,0.3696,1.0,1.2949,0.7393,0.5214,True
+age=60 and over & insulin=Yes,diabetes_med=Yes,0.3412,1.0,1.2949,0.7209,0.5582,True
+insulin=Yes & prior_inpatient=None,diabetes_med=Yes,0.341,1.0,1.2949,0.7208,0.5585,True
+insulin=Yes & med_change=Yes & readmit_30d=No,diabetes_med=Yes,0.3281,1.0,1.2949,0.7124,0.5751,True
+A1C_tested=No & med_change=Yes & readmit_30d=No,diabetes_med=Yes,0.3235,1.0,1.2949,0.7094,0.5811,True
+insulin=Yes & prior_inpatient=None & readmit_30d=No,diabetes_med=Yes,0.3094,1.0,1.2949,0.7003,0.5993,True
+age=60 and over & med_change=Yes,diabetes_med=Yes,0.305,1.0,1.2949,0.6975,0.6051,True
+med_change=Yes & prior_inpatient=None,diabetes_med=Yes,0.3034,1.0,1.2949,0.6964,0.6071,True
+age=60 and over & insulin=Yes & readmit_30d=No,diabetes_med=Yes,0.2971,1.0,1.2949,0.6923,0.6154,True
+A1C_tested=No & insulin=Yes & med_change=Yes,diabetes_med=Yes,0.2954,1.0,1.2949,0.6913,0.6174,True
+admission=Emergency & insulin=Yes,diabetes_med=Yes,0.2858,1.0,1.2949,0.685,0.63,True
+A1C_tested=No & age=60 and over & insulin=Yes,diabetes_med=Yes,0.2839,1.0,1.2949,0.6838,0.6324,True
+insulin=Yes & meds=Medium,diabetes_med=Yes,0.2781,1.0,1.2949,0.68,0.6399,True
+med_change=Yes & prior_inpatient=None & readmit_30d=No,diabetes_med=Yes,0.2753,1.0,1.2949,0.6782,0.6435,True
+age=60 and over & med_change=Yes & readmit_30d=No,diabetes_med=Yes,0.2667,1.0,1.2949,0.6727,0.6546,True
+A1C_tested=No & insulin=Yes & prior_inpatient=None,diabetes_med=Yes,0.2619,1.0,1.2949,0.6696,0.6609,True
+A1C_tested=No & age=60 and over & med_change=Yes,diabetes_med=Yes,0.2526,1.0,1.2949,0.6636,0.6729,True
+admission=Emergency & insulin=Yes & readmit_30d=No,diabetes_med=Yes,0.2498,1.0,1.2949,0.6618,0.6765,True
+med_change=Yes & meds=Medium,diabetes_med=Yes,0.244,1.0,1.2949,0.658,0.6841,True
+insulin=Yes & meds=Medium & readmit_30d=No,diabetes_med=Yes,0.2429,1.0,1.2949,0.6573,0.6854,True
+age=60 and over & insulin=Yes & med_change=Yes,diabetes_med=Yes,0.2421,1.0,1.2949,0.6567,0.6865,True
+insulin=Yes & med_change=Yes & prior_inpatient=None,diabetes_med=Yes,0.2399,1.0,1.2949,0.6553,0.6893,True
+admission=Emergency & med_change=Yes,diabetes_med=Yes,0.2385,1.0,1.2949,0.6544,0.6911,True
+insulin=Yes & stay=Short,diabetes_med=Yes,0.2363,1.0,1.2949,0.653,0.694,True
+A1C_tested=No & med_change=Yes & prior_inpatient=None,diabetes_med=Yes,0.233,1.0,1.2949,0.6508,0.6983,True
+A1C_tested=No & insulin=Yes & meds=Medium,diabetes_med=Yes,0.2247,1.0,1.2949,0.6455,0.7091,True
+A1C_tested=No & admission=Emergency & insulin=Yes,diabetes_med=Yes,0.2215,1.0,1.2949,0.6434,0.7132,True
+age=60 and over & insulin=Yes & prior_inpatient=None,diabetes_med=Yes,0.2162,1.0,1.2949,0.64,0.72,True
+med_change=Yes & meds=Medium & readmit_30d=No,diabetes_med=Yes,0.2147,1.0,1.2949,0.639,0.722,True
+insulin=Yes & readmit_30d=No & stay=Short,diabetes_med=Yes,0.2105,1.0,1.2949,0.6363,0.7275,True
+admission=Emergency & med_change=Yes & readmit_30d=No,diabetes_med=Yes,0.209,1.0,1.2949,0.6353,0.7293,True
+insulin=Yes & stay=Medium,diabetes_med=Yes,0.2065,1.0,1.2949,0.6337,0.7326,True
+med_change=Yes & stay=Short,diabetes_med=Yes,0.2008,1.0,1.2949,0.63,0.74,True
+age=60 and over & med_change=Yes & prior_inpatient=None,diabetes_med=Yes,0.1977,1.0,1.2949,0.628,0.744,True
+A1C_tested=No & med_change=Yes & meds=Medium,diabetes_med=Yes,0.1957,1.0,1.2949,0.6267,0.7466,True
+admission=Emergency & insulin=Yes & med_change=Yes,diabetes_med=Yes,0.1951,1.0,1.2949,0.6263,0.7473,True
+insulin=Yes & med_change=Yes & meds=Medium,diabetes_med=Yes,0.195,1.0,1.2949,0.6262,0.7475,True
+A1C_tested=No & insulin=Yes & stay=Short,diabetes_med=Yes,0.1943,1.0,1.2949,0.6258,0.7484,True
+insulin=Yes & prior_inpatient=1 or more,diabetes_med=Yes,0.1922,1.0,1.2949,0.6244,0.7511,True
+age=Under 60 & insulin=Yes,diabetes_med=Yes,0.192,1.0,1.2949,0.6243,0.7514,True
+age=60 and over & insulin=Yes & meds=Medium,diabetes_med=Yes,0.1847,1.0,1.2949,0.6196,0.7609,True
+A1C_tested=No & admission=Emergency & med_change=Yes,diabetes_med=Yes,0.1828,1.0,1.2949,0.6183,0.7634,True
+med_change=Yes & stay=Medium,diabetes_med=Yes,0.1822,1.0,1.2949,0.618,0.764,True
+admission=Emergency & age=60 and over & insulin=Yes,diabetes_med=Yes,0.1804,1.0,1.2949,0.6168,0.7664,True
+admission=Emergency & insulin=Yes & prior_inpatient=None,diabetes_med=Yes,0.18,1.0,1.2949,0.6166,0.7669,True
+med_change=Yes & readmit_30d=No & stay=Short,diabetes_med=Yes,0.1799,1.0,1.2949,0.6165,0.767,True
+insulin=Yes & readmit_30d=No & stay=Medium,diabetes_med=Yes,0.1792,1.0,1.2949,0.616,0.768,True
+insulin=Yes & meds=Medium & prior_inpatient=None,diabetes_med=Yes,0.1737,1.0,1.2949,0.6124,0.7751,True
+age=Under 60 & insulin=Yes & readmit_30d=No,diabetes_med=Yes,0.1699,1.0,1.2949,0.61,0.78,True
+A1C_tested=No & med_change=Yes & stay=Short,diabetes_med=Yes,0.1659,1.0,1.2949,0.6074,0.7852,True
+age=60 and over & med_change=Yes & meds=Medium,diabetes_med=Yes,0.1645,1.0,1.2949,0.6065,0.787,True
+A1C_tested=No & insulin=Yes & prior_inpatient=1 or more,diabetes_med=Yes,0.1634,1.0,1.2949,0.6058,0.7884,True
+A1C_tested=No & insulin=Yes & stay=Medium,diabetes_med=Yes,0.1628,1.0,1.2949,0.6054,0.7891,True
+med_change=Yes & prior_inpatient=1 or more,diabetes_med=Yes,0.1609,1.0,1.2949,0.6041,0.7917,True
+age=Under 60 & med_change=Yes,diabetes_med=Yes,0.1593,1.0,1.2949,0.6031,0.7937,True
+med_change=Yes & readmit_30d=No & stay=Medium,diabetes_med=Yes,0.1589,1.0,1.2949,0.6029,0.7942,True
+insulin=Yes & prior_inpatient=None & stay=Short,diabetes_med=Yes,0.1583,1.0,1.2949,0.6025,0.795,True
+insulin=Yes & med_change=No,diabetes_med=Yes,0.1577,1.0,1.2949,0.6021,0.7957,True
+insulin=Yes & prior_inpatient=1 or more & readmit_30d=No,diabetes_med=Yes,0.1575,1.0,1.2949,0.602,0.796,True
+med_change=Yes & meds=Medium & prior_inpatient=None,diabetes_med=Yes,0.1565,1.0,1.2949,0.6013,0.7973,True
+insulin=Yes & med_change=Yes & stay=Short,diabetes_med=Yes,0.1559,1.0,1.2949,0.601,0.7981,True
+insulin=Yes & meds=High,diabetes_med=Yes,0.1552,1.0,1.2949,0.6005,0.7991,True
+A1C_tested=No & insulin=Yes,age=60 and over & diabetes_med=Yes,0.2839,0.6674,1.2943,0.6089,0.1375,True
+med_change=Yes,diabetes_med=Yes & readmit_30d=No,0.4084,0.8798,1.2922,0.7398,0.294,True
+med_change=Yes,diabetes_med=Yes & prior_inpatient=None,0.3034,0.6535,1.2864,0.6254,0.0654,True
+diabetes_med=Yes & readmit_30d=No,insulin=Yes,0.4669,0.6858,1.2863,0.7808,0.1977,True
+insulin=Yes,diabetes_med=Yes & readmit_30d=No,0.4669,0.8758,1.2863,0.7808,0.1977,True
+A1C_tested=No & med_change=Yes,diabetes_med=Yes & readmit_30d=No,0.3235,0.8753,1.2856,0.6752,0.4282,True
+age=60 and over & med_change=Yes,diabetes_med=Yes & readmit_30d=No,0.2667,0.8745,1.2845,0.6331,0.5227,True
+admission=Emergency & insulin=Yes,diabetes_med=Yes & readmit_30d=No,0.2498,0.8742,1.284,0.6206,0.5512,True
+insulin=Yes & med_change=Yes,diabetes_med=Yes & readmit_30d=No,0.3281,0.874,1.2837,0.678,0.4195,True
+insulin=Yes & meds=Medium,diabetes_med=Yes & readmit_30d=No,0.2429,0.8736,1.283,0.6152,0.5625,True
+diabetes_med=Yes & meds=Medium,insulin=Yes,0.2781,0.6836,1.2821,0.6026,0.1909,True
+age=60 and over & insulin=Yes,diabetes_med=Yes & readmit_30d=No,0.2971,0.8706,1.2787,0.6535,0.4685,True
+A1C_tested=No & insulin=Yes,diabetes_med=Yes & readmit_30d=No,0.3701,0.8702,1.278,0.7069,0.3472,True
+med_change=Yes,age=60 and over & diabetes_med=Yes,0.305,0.6569,1.2739,0.6242,0.0762,True
+insulin=Yes,A1C_tested=No & diabetes_med=Yes,0.4253,0.7977,1.2653,0.7362,0.1318,True
+A1C_tested=No & diabetes_med=Yes,insulin=Yes,0.4253,0.6746,1.2653,0.7362,0.1318,True
+med_change=Yes,A1C_tested=No & diabetes_med=Yes,0.3696,0.7961,1.2626,0.6911,0.2292,True
+diabetes_med=Yes & prior_inpatient=None,insulin=Yes,0.341,0.6712,1.2589,0.6554,0.0359,True
+insulin=Yes,diabetes_med=Yes & prior_inpatient=None,0.341,0.6395,1.2589,0.6554,0.0359,True
+med_change=Yes,A1C_tested=No & diabetes_med=Yes & readmit_30d=No,0.3235,0.6968,1.2589,0.6406,0.1285,True
+insulin=Yes & readmit_30d=No,A1C_tested=No & diabetes_med=Yes,0.3701,0.7926,1.2571,0.6898,0.2249,True
+diabetes_med=Yes & prior_inpatient=None & readmit_30d=No,insulin=Yes,0.3094,0.6699,1.2566,0.6251,0.104,True
+med_change=Yes & readmit_30d=No,A1C_tested=No & diabetes_med=Yes,0.3235,0.792,1.2562,0.6525,0.3104,True
+insulin=Yes,A1C_tested=No & diabetes_med=Yes & readmit_30d=No,0.3701,0.6942,1.2541,0.6814,0.0284,True
+A1C_tested=No & diabetes_med=Yes & readmit_30d=No,insulin=Yes,0.3701,0.6686,1.2541,0.6814,0.0284,True
+insulin=Yes & med_change=Yes,A1C_tested=No & diabetes_med=Yes,0.2954,0.787,1.2482,0.6278,0.359,True
+age=60 and over & diabetes_med=Yes,insulin=Yes,0.3412,0.6616,1.241,0.6508,0.0247,True
+insulin=Yes,age=60 and over & diabetes_med=Yes,0.3412,0.6399,1.241,0.6508,0.0247,True
+insulin=Yes & readmit_30d=No,age=60 and over & diabetes_med=Yes,0.2971,0.6362,1.2337,0.6061,0.0711,True
+age=60 and over & diabetes_med=Yes & readmit_30d=No,insulin=Yes,0.2971,0.6574,1.233,0.6073,0.1182,True
